@@ -1,0 +1,97 @@
+[
+  {
+    "name": "EVENTOS PY",
+    "samples": [
+      {
+        "name": "STAR 1",
+        "url": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8?&z=a",
+        "icono": "https://i.postimg.cc/VvVnM76s/photo-4974733346650917875-y.jpg",
+        "headers": {
+          "Origin": "https://www.tigosports.com.py",
+          "Referer": "https://www.tigosports.com.py/",
+          "user_uuid": "1b65a320-aeed-11eb-ae01-d90082191a3c",
+          "x-aws-server-site-by": "PxxSaJhZU8NXOUBZyX6mU2xG49j8n8ekOf2cbIpf0hU=",
+          "User-Agent": "Mozilla/5.0"
+        },
+        "type": "HLS",
+        "playable": true
+      },
+      {
+        "name": "STAR 2",
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/25646ipbno2g/master.m3u8",
+        "icono": "https://i.postimg.cc/VvVnM76s/photo-4974733346650917875-y.jpg",
+        "type": "HLS",
+        "playable": true
+      },
+      {
+        "name": "STAR 3",
+        "url": "https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2YRzpagePldPEJ/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live",
+        "icono": "https://i.postimg.cc/VvVnM76s/photo-4974733346650917875-y.jpg",
+        "headers": {
+          "Origin": "https://studio.x.com",
+          "Referer": "https://studio.x.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+        },
+        "type": "HLS",
+        "playable": true
+      },
+      {
+        "name": "STAR 4",
+        "url": "https://hugh.cdn.rumble.cloud/live/3fms19g4/live-hls/i01q-8nlo/chunklist_i1_DVR.m3u8",
+        "icono": "https://i.postimg.cc/VvVnM76s/photo-4974733346650917875-y.jpg",
+        "type": "HLS",
+        "playable": true
+      },
+      {
+        "name": "STAR 5",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/paraguay2026/playlist.m3u8",
+        "icono": "https://i.postimg.cc/VvVnM76s/photo-4974733346650917875-y.jpg",
+        "type": "HLS",
+        "playable": true
+      }
+    ]
+  },
+  {
+    "name": "⚽🇵🇾 LANCE, SOLO EVENTOS EN VIVO",
+    "samples": [
+      {
+        "url": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
+        "name": "LANCE",
+        "type": "HLS",
+        "icono": "https://i.ibb.co/d0w3vdNf/LANCE.png",
+        "playable": true
+      },
+      {
+        "url": "https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2YRzpagePldPEJ/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live",
+        "name": "LANCE 1",
+        "type": "HLS",
+        "icono": "https://i.ibb.co/Xfd6tQRk/Bal-n-Trionda-bajo-la-bandera-paraguaya.png",
+        "headers": {
+          "Origin": "https://studio.x.com/",
+          "Referer": "https://studio.x.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+        },
+        "playable": true
+      },
+      {
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/pycanal/playlist.m3u8",
+        "name": "LANCE 2",
+        "type": "HLS",
+        "icono": "https://i.ibb.co/Xfd6tQRk/Bal-n-Trionda-bajo-la-bandera-paraguaya.png",
+        "playable": true
+      },
+      {
+        "url": "https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2brBkzPyKvjkzB/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live",
+        "name": "LANCE 3",
+        "type": "HLS",
+        "icono": "https://i.ibb.co/Xfd6tQRk/Bal-n-Trionda-bajo-la-bandera-paraguaya.png",
+        "headers": {
+          "Origin": "https://studio.x.com/",
+          "Referer": "https://studio.x.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+        },
+        "playable": true
+      }
+    ]
+  }
+]
